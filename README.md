@@ -7,3 +7,10 @@ Features:
 - Forward obstacle detection
 - Stair / pothole detection
 - Audio alerts via buzzer
+
+## Prototype
+![Prototype](images/prototype.png)
+
+## Circuit Diagram
+![Circuit](images/wiring.png)
+
